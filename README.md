@@ -31,5 +31,3 @@ Independent creator project currently in development and audience-growth stage.
 ## Platform
 
 YouTube
-
-Channel: [Add your YouTube channel link here]
